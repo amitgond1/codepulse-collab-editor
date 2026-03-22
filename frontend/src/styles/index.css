@@ -1,0 +1,34 @@
+@import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(circle at 14% 20%, #d7ddff 0%, #f7f5ef 35%, #e9fef4 100%);
+  color: #111827;
+}
+
+.dark body {
+  background: radial-gradient(circle at 15% 18%, #213254 0%, #10141e 36%, #0a1018 100%);
+  color: #e5e7eb;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.glass {
+  backdrop-filter: blur(10px);
+  background-color: rgba(255, 255, 255, 0.68);
+}
+
+.dark .glass {
+  background-color: rgba(19, 26, 37, 0.72);
+}
